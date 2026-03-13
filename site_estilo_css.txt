@@ -1,0 +1,56 @@
+.O css ele vai funcionar da seguinte maneira tem 3.
+.na linha do codigo.
+.no cabeça do codigo.
+.ou... o mais usado, cria outra folha e linka ela.
+.cria uma folha nova .css e escreve o que vc quer modificar:
+    por exemplo vc quer modificar o h1? escreve h1 e abre chave '{}' tudo dentro desse bendito sera para alterar o estilo do h1.
+    sempre colocar o que que eu vou modificar, o valor disso e separar por ponto e virgula.
+.alguns comandos do css sao:
+    font-size: valor; - tamanho da fonte
+    color: nome da cor; - cor da letra
+    font-family: nome da fonte; - fonte family
+    letter-spacing - espaçamento entre as letras
+    line-height - altura entre as linhas
+    font-weight - peso da letra 
+.quando vc vai começar um trabalho em css. o site pode ja ter definido alguns estilos pre estabelecidos.
+por exemplo a margin e o padding (cobre o espaço interno entre o intem e a margem)
+primeira coisa a ser feita é resetar isso.
+    simbolo de * abre chave {} e poe tudo oq vc quer resetar la dentro.
+.tipos de cores:
+    rgb
+    nomeado
+    exadecimal: o mais usado
+.background, seleciona o body e usa a tag background.
+.pode definir o mesmo efeito para varias coisas usando virgulas exemplo:
+    h1, p, a { tal modificador}, sera aplicado para todos.
+    tambem pode fazer no modo class:
+        vc cria uma function com . e o nome que vc quer.
+        depois volta no codigo e coloca em tudo oq vc quiser usar.
+    e tem tbm como mudar pondo so no body mesmo ja que toda as letras sao brancas. vou deixar comentado la.
+.usei a tag span pra selecionar uma parte pra ficar roxa. se eu botar outra tag span ele vai deixar tudo roxo.
+a solucao é especificar: entao colocar antes do span onde que ta no caso h1.
+
+.fontfamily:
+     as mais genericas sao: serif; sans-serif; monospace; cursive; fantasy;
+.vc nao tem a fonte que ta sendo usada no projeto: googlefontes
+.modifica as fontes 
+.pra colocar direto no css. baixa a fonte e cria uma pasta pra ela no arquivo.
+    add no css com @font-face.
+    nomeia;
+    add o caminho; pra 'sair' de uma pasta e entrar em outra (pq nao estao no mesmo nivel), usa ../;
+    e add 'format(truetype)'
+    font-weight: colocar o tamanho correto da fonte que vc ta usando.
+    font-style: colocar normal pra nao ter erro
+    font-display: swap; serve para se ele nao carregar direito ele ja apresentar de uma vez a fonte reserva.
+
+.tamanho da fonte tem que identificar o formato pt é um px é outro.
+    mas sempre avaliar com o modelo que ele ta pedindo.
+. text-decoration: modificar decoração de texto, nesse caso o botão. (tirar a linha)
+    "none"
+.botao: paragrafo a. 
+    definir o background
+    definir a altura 'height' em px
+    definir a largura 'width' em px
+    definir o display para block. no caso pra ele ficar no formato de bloco e nao linha.
+    alinhar o texto no centro text-align e line-height
+    borda do botao 'border-radius'

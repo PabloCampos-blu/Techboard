@@ -1,0 +1,21 @@
+Observações sobre o site:
+.começar de cima pra baixo.
+.favicon:
+    fica na configuração do site.
+    nao vai fazer parte do conteudo.
+    tag link: serve para linkar algum recurso de pasta para a configuração principal do site.
+        rel: tipo de arquivo vc quer linkar.
+        href: origem, endereço.
+    pratica boa é deixar os favicons no mesmo nivel do index.
+    pq eles estao na cabeça do site.
+    semantica: type= 'image/svg+xml', mostra para o navegador a tipologia.
+.com relação ao passar oq vc ta vendo para os codigos, a dica boa é vc tentar replicar ele no papel.
+evita ter retrabalho.
+.dividir de acordo com o que tem no seu site:
+    header
+    sections
+e o que tem em cada um deles.
+    header nesse caso tem a logo
+    section tem uma so. Com h1, paragrafo e um link (botao)
+        botao é primariamente um link.
+.copie o texto que estar exatamente no layout pra evitar erro de digitação.
